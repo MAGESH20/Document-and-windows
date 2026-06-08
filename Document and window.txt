@@ -1,0 +1,23 @@
+WINDOW
+
+1.Displays an application on the screen.
+2.Can be moved, resized, minimized, or closed.
+3.Used to view and edit documents.
+    
+Ex:Microsoft word
+
+Docuent
+
+1.Stores information or content.
+2.Can contain text, images, tables, and charts
+3.Saved as a file on the computer
+
+ Ex:Resume.doc,Assignment.pdf.
+ project.docx = Document
+ 
+Easy understand 
+
+ you open a photo on laptop
+    
+   *photo see on screen = window
+   *photo file = document
